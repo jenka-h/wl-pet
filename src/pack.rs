@@ -88,7 +88,7 @@ impl PackCatalog {
                     }
                 }
             }
-            subdirs.sort_by(|a, b| a.0.to_lowercase().cmp(&b.0.to_lowercase()));
+            subdirs.sort_by_key(|a| a.0.to_lowercase());
             if !subdirs.is_empty() {
                 coats = subdirs;
             } else if img_dir.join("shime1.png").is_file() {
