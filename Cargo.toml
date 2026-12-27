@@ -8,7 +8,7 @@ license = "MIT"
 [dependencies]
 clap = { version = "4", features = ["derive"] }
 png = "0.17"
-smithay-client-toolkit = { version = "0.19", features = ["calloop"] }
+smithay-client-toolkit = { version = "0.19", default-features = false, features = ["calloop"] }
 wayland-client = "0.31"
 
 [profile.release]
