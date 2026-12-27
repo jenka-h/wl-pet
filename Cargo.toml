@@ -1,0 +1,17 @@
+[package]
+name = "wl-pet"
+version = "0.1.0"
+edition = "2021"
+description = "Lightweight, zero-IPC, native Wayland Layer::Top Shimeji runner"
+license = "MIT"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+png = "0.17"
+smithay-client-toolkit = { version = "0.19", features = ["calloop"] }
+wayland-client = "0.31"
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true
